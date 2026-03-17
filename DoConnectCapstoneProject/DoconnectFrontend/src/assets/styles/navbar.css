@@ -1,0 +1,101 @@
+.navbar-container {
+
+height:60px;
+width:100%;
+
+background:#111827;
+color:white;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:0 25px;
+
+border-bottom:1px solid rgba(255,255,255,0.08);
+
+}
+
+/* Logo */
+
+.navbar-logo{
+font-size:20px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* Search */
+
+.navbar-search{
+
+display:flex;
+align-items:center;
+
+background:#1f2937;
+
+padding:6px 12px;
+
+border-radius:6px;
+
+width:350px;
+}
+
+.navbar-search input{
+
+background:transparent;
+border:azure;
+outline:none;
+
+color:white;
+margin-left:10px;
+
+width:75%;
+}
+
+/* Right section */
+
+.navbar-right{
+
+display:flex;
+align-items:center;
+gap:25px;
+
+}
+
+/* Notification */
+
+.notification-bell{
+position:relative;
+cursor:pointer;
+}
+
+.notification-badge{
+
+position:absolute;
+top:-6px;
+right:-8px;
+
+background:red;
+color:white;
+
+font-size:12px;
+padding:2px 6px;
+
+border-radius:50%;
+}
+
+/* Profile */
+
+.profile-icon{
+display:flex;
+align-items:center;
+gap:8px;
+cursor:pointer;
+}
+
+.navbar-logo{
+    height: fit-content;
+    width: 150px;
+    justify-content: center;
+    margin-top: 9px;
+}

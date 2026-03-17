@@ -1,0 +1,40 @@
+.app-layout {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar area */
+
+.layout-body {
+  flex: 1;
+  display: flex;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 240px;
+  background: #111827;
+  color: white;
+  padding: 20px;
+  
+}
+
+/* Main Content */
+
+.layout-content {
+  flex: 1;
+  overflow-y: auto;
+  background: #0f172a;
+  padding: 40px;
+  padding-top: 30px;
+}
+
+.adminapp-layout-content{
+  flex: 1;
+  overflow-y: auto;
+  background: #0f172a;
+  padding: 20px;
+  padding-top: 30px;
+}

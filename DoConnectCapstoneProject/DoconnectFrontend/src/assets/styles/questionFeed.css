@@ -1,0 +1,136 @@
+/* Page Title */
+
+.feed-title{
+  font-weight:700;
+  color:#1e293b;
+  margin-bottom:30px;
+}
+
+/* Question Card */
+
+.question-card{
+  border-radius:12px;
+  border:none;
+  background:#ffffff;
+  transition:all 0.25s ease;
+}
+
+.question-card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* Question Title */
+
+.question-title{
+  font-weight:600;
+  color:#1f2937;
+}
+
+/* Description */
+
+.question-desc{
+  color:#475569;
+  font-size:15px;
+}
+
+/* Asked by section */
+
+.question-meta{
+  font-size:13px;
+  color:#64748b;
+}
+
+/* Answer Button */
+
+.answer-btn{
+  border-radius:20px;
+  padding:6px 16px;
+  font-size:14px;
+}
+
+/* Answer input */
+
+.answer-box textarea{
+  border-radius:10px;
+  border:1px solid #cbd5f5;
+  resize:none;
+}
+
+
+.submit-answer:hover{
+  background:#0c5b0472;
+}
+
+/* Answers section */
+
+.answers-title{
+  font-weight:600;
+  color:#334155;
+  margin-bottom:10px;
+}
+
+/* Individual answer */
+
+.answer-card{
+  background:#f8fafc;
+  border-radius:10px;
+  border:1px solid #e2e8f0;
+  padding:12px;
+}
+
+.answer-text{
+  font-size:14px;
+  color:#334155;
+}
+
+.answer-meta{
+  font-size:12px;
+  color:#64748b;
+}
+
+.answer-card{
+  border-radius:10px;
+  border:1px solid #e5e7eb;
+  background:#ffffff;
+  position:relative;
+}
+
+.like-count{
+  position:absolute;
+  top:10px;
+  right:12px;
+  font-weight:600;
+  color:#2563eb;
+}
+
+.answer-text{
+  font-size:15px;
+}
+
+.answer-actions button{
+  border-radius:20px;
+  height: 45px;
+  width: 80px;
+  justify-content: center;
+}
+
+.comment-box{
+  background:#f8fafc;
+  padding:10px;
+  border-radius:8px;
+}
+
+.comment-input{
+  border-radius:20px;
+}
+
+.comment-item{
+  font-size:13px;
+  margin-top:6px;
+}
+
+.comment-user{
+  font-weight:600;
+  color:#1e293b;
+}
